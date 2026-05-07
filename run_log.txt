@@ -1,0 +1,44 @@
+=== Part 2A: Singleton ===
+cart1 === cart2: true
+
+=== Part 2B: Factory ===
+[Book] "Clean Code" by Robert Martin - $35
+[Electronic] Samsung Galaxy S24 - $999
+
+=== Part 3A: Decorator ===
+[Book] "Clean Code" by Robert Martin - $35 + Gift Wrapped (+$5) + Extended Warranty (+$15)
+Final price: $55
+
+=== Part 3B: Facade ===
+
+--- Starting Checkout for "Galaxy S24" ---
+[Inventory] Checking stock for "Galaxy S24"...
+[Inventory] "Galaxy S24" is in stock.
+[Payment] Processing payment of $999...
+[Payment] Payment approved.
+[Shipping] Scheduling shipment for "Galaxy S24"...
+[Shipping] Shipment scheduled. Estimated delivery: 3-5 days.
+--- Order Complete! ---
+
+=== Part 4A: Strategy ===
+[FlatRate] Flat rate shipping: $9.99
+[WeightBased] 4kg x $3.5/kg = $14.00
+
+=== Part 4B: Command ===
+Added "Clean Code" to cart.
+[Command] Executed: Add "Clean Code" to cart.
+Cart items: [ 'Clean Code' ]
+Removed "Clean Code" from cart.
+[Command] Undone: Removed "Clean Code" from cart.
+Cart items after undo: []
+Added "Clean Code" to cart.
+[Command] Executed: Add "Clean Code" to cart.
+Cart items after re-execute: [ 'Clean Code' ]
+
+=== Part 4C: Observer ===
+[OrderTracker] Status updated to: "Processing"
+[EmailNotifier] Sending email — Order status: "Processing"
+[DashboardNotifier] Updating dashboard — Order status: "Processing"
+[OrderTracker] Status updated to: "Shipped"
+[EmailNotifier] Sending email — Order status: "Shipped"
+[DashboardNotifier] Updating dashboard — Order status: "Shipped"
